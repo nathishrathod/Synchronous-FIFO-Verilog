@@ -158,19 +158,13 @@ A self-checking testbench is developed to verify the FIFO functionality automati
 
 The testbench was additionally validated by deliberately introducing an off-by-one error in the `full` flag logic. The checker successfully detected the injected bug, demonstrating its ability to identify design errors.
 
-**Detailed Simulation Log:** [View Simulation Log](docs/sim_log.txt)
+**Simulation Log:** [View simulation log image](docs/logs.png)
 
 ## 8. Waveform Analysis
 
-The following waveforms are generated from the Verilator simulation VCD output and illustrate the important FIFO operating conditions.
+The waveform below is generated from the Verilator simulation VCD output.
 
-| Waveform | Description |
-|---|---|
-| [01 – Write and Read](docs/01_write_read.png) | Basic FIFO write and read operations |
-| [02 – Full Condition](docs/02_full.png) | FIFO reaching maximum capacity |
-| [03 – Empty Condition](docs/03_empty.png) | FIFO becoming empty after read operations |
-| [04 – Simultaneous Operations](docs/04_simultaneous.png) | Concurrent read and write behavior |
-| [05 – Pointer Wraparound](docs/05_wraparound.png) | Read and write pointer rollover |
+![FIFO simulation waveform](docs/waveform.png)
 
 ## 9. Project Structure
 
@@ -184,12 +178,8 @@ Synchronous-FIFO-Verilog/
 │   └── fifo_tb.v
 │
 ├── docs/
-│   ├── sim_log.txt
-│   ├── 01_write_read.png
-│   ├── 02_full.png
-│   ├── 03_empty.png
-│   ├── 04_simultaneous.png
-│   └── 05_wraparound.png
+│   ├── logs.png
+│   └── waveform.png
 │
 └── README.md
 ```
